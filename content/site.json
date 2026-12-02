@@ -38,6 +38,12 @@
   "record": [
     {
       "when": "Now",
+      "what": "Arts Exchange",
+      "detail": "Literature, Linguistics, and Religion",
+      "where": "McGill University"
+    },
+    {
+      "when": "Now",
       "what": "Bachelor of Science",
       "detail": "Mathematical Physics",
       "where": "University of Melbourne"
