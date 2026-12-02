@@ -28,10 +28,11 @@
     "caption": "Mathematical Physics, University of Melbourne",
     "photoAlt": "Malakai Harianto under a sandstone arch at the University of Melbourne",
     "paragraphs": [
-      "I’m an undergrad studying mathematical physics at the University of Melbourne.",
+      "I’m an undergrad studying a bachelor of science inmathematical physics at the University of Melbourne.",
       "My interests sit at the intersection of theoretical physics, scientific computing, and quantitative analytics applications.",
       "Each day I learn more about careers where hard maths problems and real research take place.",
-      "I use Python, NumPy, SciPy and Jupyter, Rust when speed matters, and LaTeX for write-ups. Off the clock: French, hockey, bass and oat magics."
+      "I use Python, NumPy, SciPy and Jupyter, Rust when speed matters, and LaTeX for write-ups.",
+      "Outside of my main degree, I love studying literature, linguistics, and religion, and I have a keen interest in hockey."
     ]
   },
   "recordTitle": "Education",
