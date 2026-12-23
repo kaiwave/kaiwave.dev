@@ -31,11 +31,18 @@
       "I’m an undergrad studying mathematical physics at the University of Melbourne.",
       "My interests sit at the intersection of theoretical physics, scientific computing, and quantitative analytics applications.",
       "Each day I learn more about careers where hard maths problems and real research take place.",
-      "I use Python, NumPy, SciPy and Jupyter, Rust when speed matters, and LaTeX for write-ups. Off the clock: French, hockey, bass and oat magics."
+      "I use Python, NumPy, SciPy and Jupyter, Rust when speed matters, and LaTeX for write-ups.",
+      "Outside of my main degree, I love learning about literature, linguistics, and religion, and I have a keen interest in hockey."
     ]
   },
   "recordTitle": "Education",
   "record": [
+    {
+      "when": "Now",
+      "what": "Arts Exchange",
+      "detail": "Literature, Linguistics, and Religion",
+      "where": "McGill University"
+    },
     {
       "when": "Now",
       "what": "Bachelor of Science",
